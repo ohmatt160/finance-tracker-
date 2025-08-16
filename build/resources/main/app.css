@@ -1,0 +1,13 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", "Arial";
+    -fx-font-size: 13px;
+}
+
+.table-view .column-header, .table-view .filler, .table-view .column-header-background {
+    -fx-background-color: -fx-base;
+}
+
+.total-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
