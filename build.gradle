@@ -18,10 +18,19 @@ dependencies {
 
 application {
     mainClass = 'com.example.financetracker.MainApp'
+    application {
+        mainClass = 'com.example.financetracker.MainApp'
+        applicationDefaultJvmArgs = [
+                "--module-path", "C:/Users/hp/Downloads/javafx-sdk-24.0.2/lib",
+                "--add-modules", "javafx.controls,javafx.fxml"
+        ]
+    }
+
+
 }
 
 javafx {
-    version = '21.0.3'
+    version = '24'
     modules = [ 'javafx.controls', 'javafx.fxml', 'javafx.graphics' ]
 }
 
